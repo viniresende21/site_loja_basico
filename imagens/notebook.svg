@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#eef2f7"/>
+  <rect x="170" y="80" width="260" height="150" rx="10" fill="#34495e"/>
+  <rect x="185" y="95" width="230" height="120" fill="#85c1e9"/>
+  <rect x="130" y="240" width="340" height="25" rx="8" fill="#5d6d7e"/>
+  <text x="300" y="330" text-anchor="middle" font-size="28" fill="#2c3e50" font-family="Arial">Notebook</text>
+</svg>
