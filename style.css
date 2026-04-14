@@ -62,7 +62,9 @@ input[type="submit"] {
 }
 
 .header-top img {
-    width: 180px;
+    width: 320px;
+    max-width: 100%;
+    height: auto;
     border-radius: 14px;
 }
 
